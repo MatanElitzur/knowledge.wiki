@@ -1,4 +1,5 @@
 1. **docker run \<Image name\>** --> Start a container if the image does not exist in the local machine will download the image and then create and start the container.
+2. **docker run -p 8080:8090 \<Image name\>** --> Start a container and set ports, 8080 is in the local machine where 8090 is in the container
 2. **docker run \<Continar Id\>** -->
 3. **docker run -it alpine sh** --> Start an interactive alpine container and start sh
 4. **docker run -it \<Image name\>** --> like the above but start the container in an interactive mode.
