@@ -1,0 +1,1 @@
+1. **docker run \<Image name\>** --> Start a container if the image does not exist in the local machine will download the image and then create and start the container.
