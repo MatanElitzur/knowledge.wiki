@@ -1,1 +1,2 @@
-1. **docker run \<Image name\>** --> Start a container if the image does not exist in the local machine will download the image and then create and start the container.
+1. **docker-compose up** --> Start the containers that configured in docker-compose.yml
+2. **docker-compose up --buid** --> rebuild the images and start the containers that configured in docker-compose.yml
