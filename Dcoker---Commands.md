@@ -1,16 +1,17 @@
-1. **docker run \<Image name\>** --> Start a container if the image does not exist in the local machine will download the image and then create and start the container.
-2. **docker run -d \<Image name\>** --> Start a container if the image does not exist in the local machine will download the image and then create and start the container, -d for executing the container in the background
-3. **docker run -p 8080:8090 \<Image name\>** --> Start a container and set ports, 8080 is in the local machine where 8090 is inside the container.
-4. **docker run \<Continar Id\>** -->
+1. **docker run \<ImageName\>** --> Start a container if the image does not exist in the local machine will download the image and then create and start the container.
+2. **docker run -d \<ImageName\>** --> Start a container if the image does not exist in the local machine will download the image and then create and start the container, -d for executing the container in the background
+3. **docker run -p 8080:8090 \<ImageName\>** --> Start a container and set ports, 8080 is in the local machine where 8090 is inside the container.
+4. **docker run \<ContinarId\>** -->
 5. **docker run -it alpine sh** --> Start an interactive alpine container and start sh
-6. **docker run -it \<Image name\>** --> like the above but start the container in an interactive mode.
-7. **docker create \<Image name\>** --> create a container from the image, the container is not running.
-8. **docker start \<Continer Id\>** --> start a container.
-9. **docker start -a \<Continer Id\>** --> start a container and display the output of the container.
+6. **docker run -it \<ImageName\>** --> like the above but start the container in an interactive mode.
+7. **docker run -p 8080:8090 -v $(pwd):/app \<ImageName OR ImageID\>** --> Start a container, -v for volume $(pwd) the current directory in local machine to map to the app directory in the container. (This is good for edit the code content in the container while the container is running)
+7. **docker create \<ImageName\>** --> create a container from the image, the container is not running.
+8. **docker start \<ContinerId\>** --> start a container.
+9. **docker start -a \<ContinerId\>** --> start a container and display the output of the container.
 10. **docker ps** --> Display all running containers.
 11. **docker ps --all** --> Display all containers that have ever been created on my machine (Also stopped containers that take disk space).
 12. **docker system prune** --> remove all stopped containers from my machine (Will free disk space).
-13. **docker logs \<Continer Id\>** --> Get the output from a container, for example, if we used the docker start command and we forget the -a the container stopped and we want to see the output.
+13. **docker logs \<ContinerId\>** --> Get the output from a container, for example, if we used the docker start command and we forget the -a the container stopped and we want to see the output.
 14. **docker stop \<Continer Id\>** --> Stops the container, and gives time for the process in the container to stop.
 15. **docker kill \<Continer Id\>** -->  Stops the container right now.
 16. **docker exec -it \<Continer Id\>** --> You can execute a command in a running container, -it allows the container to be interactive. a second process inside a running container. (Container A is running, Container B with exec command and container A Id)
