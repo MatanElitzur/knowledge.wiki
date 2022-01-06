@@ -2,7 +2,7 @@
 2. **docker run -d \<ImageName\>** --> Start a container if the image does not exist in the local machine will download the image and then create and start the container, -d for executing the container in the background
 3. **docker run -p 8080:8090 \<ImageName\>** --> Start a container and set ports, 8080 is in the local machine where 8090 is inside the container.
 4. **docker run \<ContinarId\>** -->
-4. **docker run \<ImageId\> CMD["npm","run","start"]** and then **docker run \<ImageId\> npm run test** --> Override the CMD command with npm test after container starts.
+4. **docker run \<ImageId\> npm run test** --> Override the CMD["npm","run","start"] command with npm run test after container starts.
 5. **docker run -it alpine sh** --> Start an interactive alpine container and start sh
 6. **docker run -it \<ImageName\>** --> like the above but start the container in an interactive mode.
 7. **docker run -p 8080:8090 -v /app/node_modules -v $(pwd):/app \<ImageName OR ImageID\>** --> Start a container, -v for volume $(pwd) the current directory in local machine to map to the app directory in the container. (This is good for edit the code content in the container while the container is running) -v /app/node_modules --> is bookmarking the volume. Because in our local machine there is now node_modules directory, this directory is been built during the container with the npm install command and we want to node_modules to be a place holder inside the container so don't map this folder.
