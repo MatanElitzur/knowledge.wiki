@@ -4,7 +4,7 @@
 4. **docker run \<ContinarId\>** -->
 5. **docker run -it alpine sh** --> Start an interactive alpine container and start sh
 6. **docker run -it \<ImageName\>** --> like the above but start the container in an interactive mode.
-7. **docker run -p 8080:8090 -v /app/node_modules -v $(pwd):/app \<ImageName OR ImageID\>** --> Start a container, -v for volume $(pwd) the current directory in local machine to map to the app directory in the container. (This is good for edit the code content in the container while the container is running)
+7. **docker run -p 8080:8090 -v /app/node_modules -v $(pwd):/app \<ImageName OR ImageID\>** --> Start a container, -v for volume $(pwd) the current directory in local machine to map to the app directory in the container. (This is good for edit the code content in the container while the container is running) -v /app/node_modules --> is bookmarking the volume. 
 7. **docker create \<ImageName\>** --> create a container from the image, the container is not running.
 8. **docker start \<ContinerId\>** --> start a container.
 9. **docker start -a \<ContinerId\>** --> start a container and display the output of the container.
