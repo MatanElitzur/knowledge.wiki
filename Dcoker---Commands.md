@@ -20,4 +20,4 @@
 18. **docker build .** --> Build an Image with a Dockerfile, The dot represents the current location of the Dockerfile, the result is an Image
 19. **docker build -t \<Tag name\> .** --> Build an Image with a Dockerfile, The . specifies the directory of files/folders to use for the build, -t for add a name to the image for example: **docker build -t matan/redis:latest .**  (matan - docker id)(redis - Repo/project name)(latest - version) --> To run the new image: **docker run matan/redis** it will run the latest version, equal to **docker run matan/redis:latest**
 18. **docker build -f Dockerfile.dev .** --> Build an Image with a specific Dockerfile path/name, The dot represents the current location of the Dockerfile, the result is an Image
-20. **docker attach <ContinerId>** --> ???
+20. **docker attach <ContinerId>** --> This allows you to view its ongoing output or to control it interactively
