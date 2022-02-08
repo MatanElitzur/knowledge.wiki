@@ -16,7 +16,7 @@
 13. **docker logs \<ContinerId\>** --> Get the output from a container, for example, if we used the docker start command and we forget the -a the container stopped and we want to see the output.
 14. **docker stop \<ContinerId\>** --> Stops the container, and gives time for the process in the container to stop.
 15. **docker kill \<ContinerId\>** -->  Stops the container right now.
-16. **docker exec -it \<ContinerId\>** --> You can execute a command in a running container, -it allows the container to be interactive. a second process inside a running container. (Container A is running, Container B with exec command and container A Id)
+16. **docker exec -it \<ContinerId\>** /bin/bash --> You can execute a command in a running container, -it allows the container to be interactive. a second process inside a running container. (Container A is running, Container B with exec command and container A Id)
 17. **Ctrl + D || Ctrl + C** --> Exit from an interactive continar (container that started with -it).
 18. **docker build .** --> Build an Image with a Dockerfile, The dot represents the current location of the Dockerfile, the result is an Image
 19. **docker build -t \<Tag name\> .** --> Build an Image with a Dockerfile, The . specifies the directory of files/folders to use for the build, -t for add a name to the image for example: **docker build -t matan/redis:latest .**  (matan - docker id)(redis - Repo/project name)(latest - version) --> To run the new image: **docker run matan/redis** it will run the latest version, equal to **docker run matan/redis:latest**
