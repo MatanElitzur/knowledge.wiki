@@ -8,8 +8,8 @@
 * kubectl get pvc --> get all the difference volumes claims
 * kubectl get secrets
 * kubectl create secret <secret_type> <secret_name> --from-literal key=value --> Kubectl create secret generic mypassword --from-literal  password=abcd1234
-* kubectl delete deployment <Deployment Name> --> kubectl delete deployment client-deplyment --> remove an object
-* kubectl delete service <Service Name> --> kubectl delete service client-node-port
-* kubectl logs <Pod Name> --> kubectl logs server-deployment-58f77c7889-5gjl4
+* kubectl delete deployment < Deployment Name > --> kubectl delete deployment client-deplyment --> remove an object
+* kubectl delete service < Service Name > --> kubectl delete service client-node-port
+* kubectl logs < Pod Name > --> kubectl logs server-deployment-58f77c7889-5gjl4
 * kubectl describe storageclass --> We will get more info
 * kubectl describe pod <Pod Name>
