@@ -5,3 +5,4 @@
 * kubectl get services
 * kubectl delete deployment <Deployment Name> --> kubectl delete deployment client-deplyment
 * kubectl delete service <Service Name> --> kubectl delete service client-node-port
+* kubectl logs <Pod Name> --> kubectl logs server-deployment-58f77c7889-5gjl4
