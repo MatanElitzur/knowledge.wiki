@@ -4,7 +4,8 @@
 * kubectl get pods
 * kubectl get services
 * kubectl get storageclass --> We get all the options for K8's to create a persistence volume.
-* kubectl get pv --> get persistence volumes
+* kubectl get pv --> get persistence volumes (gets the actual volume instances)
+* kubectl get pvc --> get all the difference volumes claims
 * kubectl delete deployment <Deployment Name> --> kubectl delete deployment client-deplyment --> remove an object
 * kubectl delete service <Service Name> --> kubectl delete service client-node-port
 * kubectl logs <Pod Name> --> kubectl logs server-deployment-58f77c7889-5gjl4
