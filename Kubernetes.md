@@ -1,4 +1,5 @@
 * kubectl apply -f <File Name> --> kubectl apply -f k8s/client-deplyment.yaml
+* kubectl apply -f <Directory Name> --> kubectl apply -f k8s  --> Apply all config files IN k8s folder at the same time. 
 * kubectl get deployments
 * kubectl get services
 * kubectl delete deployment <Deployment Name> --> kubectl delete deployment client-deplyment
