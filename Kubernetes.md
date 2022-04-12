@@ -15,3 +15,7 @@
 * kubectl describe pod <pod_name>
 
 * minikube dashboard --> Opening K8's dashboard in default browser.
+The Dashboard UI is not deployed by default. To deploy it, run the following command:
+kubectl apply -f https://raw.githubusercontent.com/kubernetes/dashboard/v2.5.0/aio/deploy/recommended.yaml
+(Source: https://kubernetes.io/docs/tasks/access-application-cluster/web-ui-dashboard/#deploying-the-dashboard-ui)
+
