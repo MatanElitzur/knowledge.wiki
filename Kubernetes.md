@@ -13,3 +13,5 @@
 * kubectl logs <pod_name> --> kubectl logs server-deployment-58f77c7889-5gjl4
 * kubectl describe storageclass --> We will get more info
 * kubectl describe pod <pod_name>
+
+* minikube dashboard --> Opening K8's dashboard in default browser.
