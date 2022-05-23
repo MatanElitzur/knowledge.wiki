@@ -7,6 +7,7 @@
 7. **docker run -it alpine sh** --> Start an interactive alpine container and start sh
 8. **docker run -it \<ImageName\>** --> like the above but start the container in an interactive mode.
 7. **docker run -p 8080:8090 -v /app/node_modules -v $(pwd):/app \<ImageName OR ImageID\>** --> Start a container, -v for volume $(pwd) the current directory in local machine to map to the app directory in the container. (This is good for edit the code content in the container while the container is running) -v /app/node_modules --> is bookmarking the volume. Because in our local machine there is now node_modules directory, this directory is been built during the container with the npm install command and we want to node_modules to be a place holder inside the container so don't map this folder.
+8. **docker run -it -v $(pwd):/app ruby:2.3 sh** --> run docker -it (interactive) -v (volume), ruby:2.3 (Image name), sh (run command in containar)
 7. **docker create \<ImageName\>** --> create a container from the image, the container is not running.
 8. **docker start \<ContinerId\>** --> start a container.
 9. **docker start -a \<ContinerId\>** --> start a container and display the output of the container.
