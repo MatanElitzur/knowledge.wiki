@@ -32,3 +32,6 @@
 3. docker push bit-ce.int.repositories.cloud.sap/docker-terraform-cf/docker-terraform1.5.7-cf:latest
 ## Call from Jenkins
 1. bit-ce.int.repositories.cloud.sap/docker-terraform-cf/docker-terraform1.5.7-cf:latest
+## Clean
+1. docker system prune -a --> Remove all stopped containers and network not used and images without containers and all build cache
+![image](https://github.com/MatanElitzur/knowledge/assets/5338745/3c597293-186c-42e8-8e0a-ecb7ed770c3e)
