@@ -37,3 +37,4 @@
 ## Clean
 33. docker system prune -a --> Remove all stopped containers and network not used and images without containers and all build cache
 ![image](https://github.com/MatanElitzur/knowledge/assets/5338745/3c597293-186c-42e8-8e0a-ecb7ed770c3e)
+34. ** docker build --no-cache --platform linux/amd64 -t  \<ImageName\> . **   --> This specifies the platform for the image. In this case, the image will be built for the x86-64 (AMD64) architecture running Linux.
