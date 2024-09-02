@@ -2,7 +2,7 @@
 2. **docker run \<ImageName\>** --> Start a container if the image does not exist in the local machine will download the image and then create and start the container.
 3. **docker run -d \<ImageName\>** --> Start a container if the image does not exist in the local machine will download the image and then create and start the container, -d for executing the container in the background
   example: docker run -it docker.wdf.sap.corp:51089/bit_ce/ci-docker-node-puppeteer-cf:2.0.0
-4. ***docker run -it <IMAGE> /bin/bash*** --> docker run -it bit-ce.int.repositories.cloud.sap/java17-maven-docker:2.1 /bin/bash
+4. ***docker run -it \<IMAGE\> /bin/bash*** --> docker run -it bit-ce.int.repositories.cloud.sap/java17-maven-docker:2.1 /bin/bash
 5. **docker run -p 8080:8090 \<ImageName\>** --> Start a container and set ports, 8080 is in the local machine where 8090 is inside the container.
 6. **docker run \<ContinarId\>** -->
 7. **docker run -it \<ImageId\> npm run test** --> Override the CMD["npm","run","start"] command with npm run test after container starts.
