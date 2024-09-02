@@ -26,15 +26,16 @@
 25. **docker build -t \<Tag name\> .** --> Build an Image with a Dockerfile, The . specifies the directory of files/folders to use for the build, -t for add a name to the image for example: **docker build -t matan/redis:latest .**  (matan - docker id)(redis - Repo/project name)(latest - version) --> To run the new image: **docker run matan/redis** it will run the latest version, equal to **docker run matan/redis:latest**
 26. **docker build -f Dockerfile.dev .** --> Build an Image with a specific Dockerfile path/name, The dot represents the current location of the Dockerfile, the result is an Image
 27. **docker attach <ContinerId>** --> This allows you to view its ongoing output or to control it interactively
+28. ** docker build --no-cache --platform linux/amd64 -t  \<ImageName\> . **   --> This specifies the platform for the image. In this case, the image will be built for the x86-64 (AMD64) architecture running Linux.
+
 ## Example of build and tag
-28. docker build -t docker-terraform1.5.7-cf . --> The name of the tag is docker-terraform1.5.7-cf
+1. docker build -t docker-terraform1.5.7-cf . --> The name of the tag is docker-terraform1.5.7-cf
 ## Upload to Artifactory:
-29. docker tag docker-terraform1.5.7-cf bit-ce.int.repositories.cloud.sap/docker-terraform-cf/docker-terraform1.5.7-cf:latest
-30. docker login bit-ce.int.repositories.cloud.sap
-31. docker push bit-ce.int.repositories.cloud.sap/docker-terraform-cf/docker-terraform1.5.7-cf:latest
+1. docker tag docker-terraform1.5.7-cf bit-ce.int.repositories.cloud.sap/docker-terraform-cf/docker-terraform1.5.7-cf:latest
+2. docker login bit-ce.int.repositories.cloud.sap
+3. docker push bit-ce.int.repositories.cloud.sap/docker-terraform-cf/docker-terraform1.5.7-cf:latest
 ## Call from Jenkins
-32. bit-ce.int.repositories.cloud.sap/docker-terraform-cf/docker-terraform1.5.7-cf:latest
+1. bit-ce.int.repositories.cloud.sap/docker-terraform-cf/docker-terraform1.5.7-cf:latest
 ## Clean
-33. docker system prune -a --> Remove all stopped containers and network not used and images without containers and all build cache
+1. docker system prune -a --> Remove all stopped containers and network not used and images without containers and all build cache
 ![image](https://github.com/MatanElitzur/knowledge/assets/5338745/3c597293-186c-42e8-8e0a-ecb7ed770c3e)
-34. ** docker build --no-cache --platform linux/amd64 -t  \<ImageName\> . **   --> This specifies the platform for the image. In this case, the image will be built for the x86-64 (AMD64) architecture running Linux.
